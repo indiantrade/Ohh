@@ -1,56 +1,296 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Stock Advisor Group – Stock Market Education</title>
-<meta name="description" content="Stock market education and learning community on Telegram. Educational content only.">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{min-height:100%}
-body{font-family:Roboto,-apple-system,"Segoe UI",Arial,sans-serif;background:linear-gradient(160deg,#050b2e 0%,#0a2a63 55%,#0b4f95 100%);background-attachment:fixed;color:#fff;display:flex;align-items:center;justify-content:center;min-height:100vh;min-height:100dvh;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));-webkit-text-size-adjust:100%}
-.card{width:100%;max-width:395px;background:#06122b;border-radius:30px;padding:30px 20px 22px;text-align:center;box-shadow:0 25px 60px rgba(0,0,0,.45)}
-.avatar{width:114px;height:114px;border-radius:50%;border:4px solid #00d9ff;object-fit:cover;display:block;margin:0 auto 18px}
-h1{font-size:clamp(20px,6.2vw,26px);font-weight:800;line-height:1.2;margin-bottom:20px}
-.btn{display:block;width:100%;padding:15px 10px;border-radius:999px;background:linear-gradient(90deg,#00e1ff,#00f5a0);color:#000;font-weight:800;font-size:17px;text-decoration:none;transition:transform .15s}
-.btn:active{transform:scale(.97)}
-.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-ul{list-style:none;margin:20px 0;display:grid;gap:11px}
-li{font-size:clamp(14px,4.2vw,17px);color:#d8dde8;line-height:1.35}
-#redir{margin:12px 0 8px;font-size:12px;color:#9fb3d1;min-height:20px}
-.disc{font-size:11px;color:#7d889c;line-height:1.5}
-@media(prefers-reduced-motion:reduce){.btn{transition:none}}
-</style>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1172480435433491');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1172480435433491&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIKAS LADDA | Stock Market Educational Community</title>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1842892336648988');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1842892336648988&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        :root {
+            --bg-primary: #0a0e17;
+            --bg-secondary: #131a29;
+            --accent-green: #00c805;
+            --accent-telegram: #24A1DE;
+            --accent-telegram-hover: #1b87bc;
+            --text-main: #ffffff;
+            --text-muted: #94a3b8;
+            --border-color: #1e293b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 24px 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 28px 22px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .logo-wrapper {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 16px;
+            border-radius: 50%;
+            padding: 3px;
+            background: linear-gradient(135deg, var(--accent-telegram), var(--accent-green));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            background-color: var(--bg-primary);
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: rgba(0, 200, 5, 0.12);
+            color: var(--accent-green);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+
+        .features {
+            text-align: left;
+            background-color: rgba(10, 14, 23, 0.6);
+            border-radius: 12px;
+            padding: 16px 18px;
+            margin-bottom: 26px;
+            border: 1px solid var(--border-color);
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 12px;
+            font-size: 14px;
+            color: #e2e8f0;
+        }
+
+        .feature-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .check-icon {
+            color: var(--accent-green);
+            font-weight: bold;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        .cta-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            background-color: var(--accent-telegram);
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 700;
+            padding: 16px 20px;
+            border-radius: 12px;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+            box-shadow: 0 4px 14px rgba(36, 161, 222, 0.35);
+        }
+
+        .cta-btn:hover {
+            background-color: var(--accent-telegram-hover);
+        }
+
+        .cta-btn:active {
+            transform: scale(0.98);
+        }
+
+        .telegram-icon {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+        }
+
+        .free-note {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-top: 10px;
+        }
+
+        .disclaimer {
+            margin-top: 24px;
+            padding-top: 18px;
+            border-top: 1px solid var(--border-color);
+            font-size: 11px;
+            color: #64748b;
+            text-align: justify;
+            line-height: 1.5;
+        }
+
+        .disclaimer strong {
+            color: #94a3b8;
+        }
+
+        .footer-links {
+            margin-top: 14px;
+            text-align: center;
+            font-size: 11px;
+            color: #64748b;
+        }
+
+        .footer-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .promoted-by {
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(30, 41, 59, 0.7);
+            font-size: 12px;
+            color: var(--text-muted);
+            text-align: center;
+        }
+
+        .promoted-by a {
+            color: var(--accent-telegram);
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.3px;
+        }
+
+        .promoted-by a:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
 <body>
-<main class="card">
-  <img class="avatar" src="https://iili.io/oq0wQJn.jpg" alt="Stock Advisor Group">
-  <h1>𝑺𝑻𝑶𝑪𝑲 𝑨𝑫𝑽𝑰𝑺𝑶𝑹 𝑮𝑹𝑶𝑼𝑷 ™</h1>
-  <a class="btn" href="https://t.me/+OqScNwZKKJFhMzk1" target="_blank" rel="noopener">Join Telegram</a>
-  <ul>
-    <li>📊 Stock Market Education</li>
-    <li>📚 Learn Nifty, BankNifty &amp; Sensex Basics</li>
-    <li>🎓 Beginner-Friendly Learning</li>
-  </ul>
-  <a class="btn" href="https://t.me/+OqScNwZKKJFhMzk1" target="_blank" rel="noopener">Join Telegram</a>
-    <p class="disc">Disclaimer: This page is for educational purposes only and is not investment advice. We are not SEBI registered. Market investments are subject to risk; no profit or return is guaranteed.</p>
-</main>
+
+    <div class="container">
+        <div class="card">
+            <div class="logo-wrapper">
+                <img src="https://iili.io/oxr37pe.jpg" alt="VIKAS LADDA Logo">
+            </div>
+
+            <div class="badge">Market Education & Analysis</div>
+
+            <h1>𝗩𝗜𝗞𝗔𝗦 𝗟𝗔𝗗𝗗𝗔</h1>
+            <p class="subtitle">Learn Technical Analysis, Chart Patterns & Market Structure with Daily Educational Updates.</p>
+
+            <div class="features">
+                <div class="feature-item">
+                    <span class="check-icon">✓</span>
+                    <span>Daily Nifty & BankNifty Chart Study</span>
+                </div>
+                <div class="feature-item">
+                    <span class="check-icon">✓</span>
+                    <span>Price Action & Risk Management Concepts</span>
+                </div>
+                <div class="feature-item">
+                    <span class="check-icon">✓</span>
+                    <span>Live Market Structure & Educational Insights</span>
+                </div>
+                <div class="feature-item">
+                    <span class="check-icon">✓</span>
+                    <span>Beginner-Friendly Learning Community</span>
+                </div>
+            </div>
+
+            <a href="https://t.me/+vtrrhPcCH3NhYTk1" target="_blank" rel="noopener noreferrer" class="cta-btn">
+                <svg class="telegram-icon" viewBox="0 0 24 24">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                Join Free Telegram Channel
+            </a>
+
+            <p class="free-note">100% Free Educational Access • Instant Redirect</p>
+
+            <div class="disclaimer">
+                <strong>Disclaimer:</strong> 𝗩𝗜𝗞𝗔𝗦 𝗟𝗔𝗗𝗗𝗔 is strictly an educational platform. All content shared in the Telegram channel is for learning and informational purposes only. We are not SEBI registered advisors and do not provide guaranteed returns, investment advice, or buy/sell tips. Stock market investments are subject to market risks. Please consult a certified financial advisor before making any financial decisions.
+            </div>
+
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a> • 
+                <a href="#terms">Terms of Use</a>
+            </div>
+
+            <div class="promoted-by">
+                Promoted By <a href="https://t.me/+3XoqJNLxYHswNTc1" target="_blank" rel="noopener noreferrer">AD BUILD AGENCY</a>
+            </div>
+        </div>
+    </div>
+
 </body>
 </html>
